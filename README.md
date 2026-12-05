@@ -1,2 +1,2 @@
-# memfiz-partfolio.github.io
+# memfiz-portfolio.github.io
 Memfiz Портфолио 
